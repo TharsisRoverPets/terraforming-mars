@@ -22,7 +22,7 @@ export class HermeticOrderOfMars extends Card implements IProjectCard {
       metadata: {
         cardNumber: 'X56',
         renderData: CardRenderer.builder((b) => {
-          b.production((pb) => pb.megacredits(1).slash().emptyTile().asterix());
+          b.megacredits(1).slash().emptyTile().asterix();
         }),
         description: 'Oxygen must be 4% or lower. Gain 1 M€ per empty area adjacent to your tiles. (Nerf: -7 cost -2 M€ production.)',
       },
